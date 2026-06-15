@@ -1,0 +1,3 @@
+# MICROGRAD-Karpathy
+
+just starting 
